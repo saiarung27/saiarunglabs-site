@@ -1,7 +1,10 @@
 {
   "name": "saiarunglabs",
   "compatibility_date": "2025-06-01",
+  // Only the public/ folder is uploaded and served. Keeping the site files
+  // in their own folder means .git, wrangler.jsonc, package.json and README
+  // are never deployed, so they can't be downloaded from the live site.
   "assets": {
-    "directory": "."
+    "directory": "./public"
   }
 }
